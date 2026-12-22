@@ -86,7 +86,7 @@ load_dotenv(BASE_DIR / ".env")
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': os.getenv('DB_NAME'),  # same name as your .env file
+        'NAME': os.getenv('olympics-4'),  # same name as your .env file
         'USER': 'postgres',
         'PASSWORD': os.getenv('DB_PASSWORD'),
         'HOST': 'localhost',  
